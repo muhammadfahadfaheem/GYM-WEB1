@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(45deg, red , green, yellow);
+        font-family: 'Courier New', Courier, monospace;
+       
+    }
+
+    .container{
+
+        background-color: #222;
+        padding: 20px;
+        border-radius: 20px;
+        border: 5px solid #111;
+        text-align: center;
+        box-shadow: 0  0 2px 4px aliceblue;
+    }
+
+    .light{
+
+        
+        border: 2px solid black;
+        height: 80px;
+        width: 80px;
+
+        margin: 15px 20px;
+        border-radius: 50%;
+        background-color: #444;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+        font-weight: bold;
+        
+    }
+
+
+    .text{
+
+        color: white;
+        font-size: 24px;
+        font-weight: bold;
+        margin-top: 20px;
+        height: 30px;
+        border: 5px groove yellowgreen;
+    }
+
+    .red{ animation: redlight 9s infinite;}
+    .yellow{ animation: yellowlight 9s infinite;}
+    .green { animation: greenlight 9s infinite;}
+
+
+    @keyframes redlight {
+
+        0% , 33% { background: red; box-shadow: 0 0 30px red;  🛑}
+        34% , 100% { background: #444; box-shadow: none} 
+
+        
+    }
+
+    @keyframes yellowlight {
+
+        0% , 33% { background: #444; box-shadow: none} 
+       34% , 66%{ background: yellow; box-shadow: 0 0 30px yellow;  🙌}
+        67% , 100% { background: #444 ; box-shadow: none;}
+    }
+
+    @keyframes greenlight {
+
+         0% , 66% { background: #444; box-shadow: none;}
+        67% , 100% { background: green ; box-shadow: 0 0 30px green  ⛳} 
+
+        
+    }
+
+    /* @keyframes blink {
+
+        0% { background: red;}
+        50% { background: yellow;}
+        100%{ background: green;}
+    } */
+
+
+
+</style>
+<body>
+    
+    <div class="container">
+
+        <div class="light  red">STOP</div>
+        <div class="light  yellow">READY</div>
+        <div class="light  green">GO</div>
+
+
+        <div class="text" style="background-color: #111; color: chartreuse;"> FAHAD </div>
+    </div>
+</body>
+</html>
